@@ -74,4 +74,4 @@
 ## 🤝 贡献与交流
 欢迎提出 Issue 或提交 Pull Request。如果你用这个 Skill 考到了理想的分数，欢迎在 Discussions 里分享你的喜悦！
 
-*Author: [你的名字 / GitHub ID]*
+*Author: [NyteZHANG]*
